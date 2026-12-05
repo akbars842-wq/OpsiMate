@@ -53,7 +53,7 @@ export const LeftSidebar = ({ collapsed }: LeftSidebarProps) => {
 				>
 					<PreserveQueryLink to="/">
 						<Bell className="h-5 w-5 shrink-0" />
-						<span className={cn('font-medium', collapsed && 'sr-only')}>Alerts</span>
+						<span className={cn('font-medium', collapsed && 'sr-only')}>Алерты</span>
 					</PreserveQueryLink>
 				</Button>
 
@@ -64,7 +64,7 @@ export const LeftSidebar = ({ collapsed }: LeftSidebarProps) => {
 				>
 					<PreserveQueryLink to="/dashboards">
 						<LayoutDashboard className="h-5 w-5 shrink-0" />
-						<span className={cn('font-medium', collapsed && 'sr-only')}>Dashboards</span>
+						<span className={cn('font-medium', collapsed && 'sr-only')}>Дашборды</span>
 					</PreserveQueryLink>
 				</Button>
 
@@ -75,7 +75,7 @@ export const LeftSidebar = ({ collapsed }: LeftSidebarProps) => {
 				>
 					<PreserveQueryLink to="/insights">
 						<BarChart3 className="h-5 w-5 shrink-0" />
-						<span className={cn('font-medium', collapsed && 'sr-only')}>Insights</span>
+						<span className={cn('font-medium', collapsed && 'sr-only')}>Аналитика</span>
 					</PreserveQueryLink>
 				</Button>
 
@@ -86,7 +86,7 @@ export const LeftSidebar = ({ collapsed }: LeftSidebarProps) => {
 				>
 					<PreserveQueryLink to="/mute-policies">
 						<BellOff className="h-5 w-5 shrink-0" />
-						<span className={cn('font-medium', collapsed && 'sr-only')}>Mute Policies</span>
+						<span className={cn('font-medium', collapsed && 'sr-only')}>Правила заглушения</span>
 					</PreserveQueryLink>
 				</Button>
 
@@ -97,7 +97,7 @@ export const LeftSidebar = ({ collapsed }: LeftSidebarProps) => {
 				>
 					<PreserveQueryLink to="/actions">
 						<Zap className="h-5 w-5 shrink-0" />
-						<span className={cn('font-medium', collapsed && 'sr-only')}>Actions</span>
+						<span className={cn('font-medium', collapsed && 'sr-only')}>Действия</span>
 					</PreserveQueryLink>
 				</Button>
 
@@ -108,7 +108,7 @@ export const LeftSidebar = ({ collapsed }: LeftSidebarProps) => {
 				>
 					<PreserveQueryLink to="/enrichments">
 						<Sparkles className="h-5 w-5 shrink-0" />
-						<span className={cn('font-medium', collapsed && 'sr-only')}>Enrichment</span>
+						<span className={cn('font-medium', collapsed && 'sr-only')}>Обогащение</span>
 					</PreserveQueryLink>
 				</Button>
 			</div>
@@ -126,7 +126,7 @@ export const LeftSidebar = ({ collapsed }: LeftSidebarProps) => {
 						>
 							<PreserveQueryLink to="/integrations">
 								<Puzzle className="h-5 w-5 shrink-0" />
-								<span className={cn('font-medium', collapsed && 'sr-only')}>Integrations</span>
+								<span className={cn('font-medium', collapsed && 'sr-only')}>Интеграции</span>
 							</PreserveQueryLink>
 						</Button>
 					)}
@@ -141,7 +141,7 @@ export const LeftSidebar = ({ collapsed }: LeftSidebarProps) => {
 						>
 							<PreserveQueryLink to="/settings">
 								<Settings className="h-5 w-5 shrink-0 items-center" />
-								<span className={cn('font-medium', collapsed && 'sr-only')}>Settings</span>
+								<span className={cn('font-medium', collapsed && 'sr-only')}>Настройки</span>
 							</PreserveQueryLink>
 						</Button>
 					)}
@@ -155,7 +155,7 @@ export const LeftSidebar = ({ collapsed }: LeftSidebarProps) => {
 					>
 						<PreserveQueryLink to="/oncall">
 							<PhoneCall className="h-5 w-5 shrink-0" />
-							<span className={cn('font-medium', collapsed && 'sr-only')}>On-Call</span>
+							<span className={cn('font-medium', collapsed && 'sr-only')}>Дежурства</span>
 						</PreserveQueryLink>
 					</Button>
 					<ProfileButton collapsed={collapsed} />
