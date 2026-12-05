@@ -47,7 +47,7 @@ export const DashboardLayout = ({ children }: DashboardLayoutProps) => {
 					className="h-9 w-9 rounded-md"
 				>
 					<Menu className="h-5 w-5" />
-					<span className="sr-only">Toggle Menu</span>
+					<span className="sr-only">Открыть меню</span>
 				</Button>
 				<h1 className="text-lg font-semibold text-foreground">OpsiMate</h1>
 			</div>
@@ -65,7 +65,7 @@ export const DashboardLayout = ({ children }: DashboardLayoutProps) => {
 					<button
 						className="absolute top-4 right-4 p-1.5 rounded-full hover:bg-muted transition-colors"
 						onClick={() => setMobileSidebarOpen(false)}
-						aria-label="Close sidebar"
+						aria-label="Закрыть боковую панель"
 					>
 						<X className="h-5 w-5" />
 					</button>
@@ -90,7 +90,7 @@ export const DashboardLayout = ({ children }: DashboardLayoutProps) => {
 						onClick={() => setSidebarCollapsed(!isSidebarCollapsed)}
 						variant="ghost"
 						size="icon"
-						aria-label={isSidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
+						aria-label={isSidebarCollapsed ? 'Развернуть боковую панель' : 'Свернуть боковую панель'}
 						className="z-10 absolute top-1/2 -left-4 -translate-y-1/2 border bg-background hover:bg-muted rounded-full h-8 w-8 hidden md:flex items-center justify-center p-0! text-foreground"
 					>
 						{isSidebarCollapsed ? (

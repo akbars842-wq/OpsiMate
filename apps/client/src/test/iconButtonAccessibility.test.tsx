@@ -62,13 +62,37 @@ test('updates the sidebar toggle name when its state changes', () => {
 		</DashboardLayout>
 	);
 
-	const collapseButton = screen.getByRole('button', { name: 'Collapse sidebar' });
+	const openMenuButton = screen.getByRole('button', { name: 'Открыть меню' });
+	fireEvent.click(openMenuButton);
+	fireEvent.click(screen.getByRole('button', { name: 'Закрыть боковую панель' }));
+	expect(openMenuButton).toBeInTheDocument();
+
+	const collapseButton = screen.getByRole('button', { name: 'Свернуть боковую панель' });
 	fireEvent.click(collapseButton);
 
-	const expandButton = screen.getByRole('button', { name: 'Expand sidebar' });
+	const expandButton = screen.getByRole('button', { name: 'Развернуть боковую панель' });
 	fireEvent.click(expandButton);
 
-	expect(screen.getByRole('button', { name: 'Collapse sidebar' })).toBeInTheDocument();
+	expect(screen.getByRole('button', { name: 'Свернуть боковую панель' })).toBeInTheDocument();
+});
+
+test('exposes sidebar navigation links in Russian without changing their destinations', () => {
+	render(<LeftSidebar collapsed={false} />);
+
+	const links = [
+		['Алерты', '/'],
+		['Дашборды', '/dashboards'],
+		['Аналитика', '/insights'],
+		['Правила заглушения', '/mute-policies'],
+		['Действия', '/actions'],
+		['Обогащение', '/enrichments'],
+		['Дежурства', '/oncall'],
+	] as const;
+
+	for (const [name, href] of links) {
+		expect(screen.getByRole('link', { name })).toHaveAttribute('href', href);
+	}
+	expect(screen.getByRole('link', { name: /Профиль$/ })).toHaveAttribute('href', '/profile');
 });
 
 test('names the alert grouping control by its action', () => {

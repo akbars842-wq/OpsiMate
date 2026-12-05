@@ -51,7 +51,7 @@ export const ProfileButton = ({ collapsed }: ProfileButtonProps) => {
 						{userInitials}
 					</span>
 				</div>
-				<span className={cn('font-medium', collapsed && 'sr-only')}>Profile</span>
+				<span className={cn('font-medium', collapsed && 'sr-only')}>Профиль</span>
 			</PreserveQueryLink>
 		</Button>
 	);
